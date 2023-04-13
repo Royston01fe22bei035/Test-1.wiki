@@ -8,6 +8,7 @@
 |4|Arc Warlock|9|5|
 |5|Arc Hunter|6|8|
 
+
 ![](https://i0.wp.com/www.thisweekinvideogames.com/wp-content/uploads/2022/05/solar-warlock-starfire-protocol.png?fit=700%2C445&ssl=1)
-![]("https://staticg.sportskeeda.com/editor/2022/06/1d471-16565099108689-1920.jpg" width="800" height="600">)
+<img src="https://staticg.sportskeeda.com/editor/2022/06/1d471-16565099108689-1920.jpg" width="900" height="600">
 ![](https://pbs.twimg.com/media/FPHQPZlWQAMXazO.jpg:small)
