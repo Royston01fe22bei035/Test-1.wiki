@@ -1,5 +1,6 @@
 # Welcome to the Test-1 wiki!
 
+
 | Sl.No | Destiny 2 build | PvP | PvE |
 |-------|-----------------|-----|-----|
 |1|Solar Warlock|7|10|
